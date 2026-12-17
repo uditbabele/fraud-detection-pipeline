@@ -1,8 +1,18 @@
+# Local environment
+.venv/
 venv/
 __pycache__/
 *.pyc
-*.pkl
 .env
-.DS_Store
+
+# Datasets and generated artifacts
+data/raw/*
+data/processed/*
+data/reports/*
 models/*.pkl
-data/
+models/*.joblib
+
+# Keep folder placeholders in Git
+!data/raw/.gitkeep
+!data/processed/.gitkeep
+!data/reports/.gitkeep
