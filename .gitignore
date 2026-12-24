@@ -5,6 +5,9 @@ __pycache__/
 *.pyc
 .env
 
+# Trained model artifacts
+/models/
+
 # Datasets and generated artifacts
 data/raw/*
 data/processed/*
